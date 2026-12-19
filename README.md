@@ -9,7 +9,7 @@
 - 用紙サイズ：A4、B5、A5。縦・横の向き切り替え。用紙ごとに一般的なサイズが初期値になります（方眼・原稿用紙・五線譜・将棋盤、囲碁盤、タブ譜、履歴書はA4、ドットはA5、罫線・漢字練習帳はB5。履歴書はA3見開き1枚）で、画面にも「一般的」の印と説明が出ます
 - ます目・間隔、線の色、線の濃さ、余白の調整。線の色と太さの初期値は用紙ごとの一般的な標準で、画面にも「一般的」の印と説明が出ます
 - 印刷（印刷画面で用紙サイズを合わせ、倍率100%・余白なしで実寸）、PNG保存（300dpi）、クリップボードへの画像コピー
-- 画面文言は日本語・英語・韓国語・スペイン語・フランス語・ヒンディー語に切り替え可能（用紙の中の見出しは日本の様式のため日本語のまま）
+- 画面文言は日本語・英語・韓国語・簡体中国語・繁体中国語・スペイン語に切り替え可能（用紙の中の見出しは日本の様式のため日本語のまま）
 - ライト／ダーク表示切り替え、スマホ対応
 
 ---
@@ -25,5 +25,5 @@ A free browser tool for making printable paper: graph paper, Japanese manuscript
 - Sizes: A4, B5, A5; portrait or landscape. Each paper type starts at its usual size (A4 for graph, manuscript, staff, shogi board, go board, tab and résumé; A5 for dot grid; B5 for ruled and kanji practice; the résumé is one A3 spread), marked "standard" on screen
 - Adjustable spacing, line color, line darkness, and margins; default colors and line weights follow the usual standard for each paper type, marked "standard" on screen
 - Print at actual size, save as PNG (300 dpi), or copy to the clipboard
-- UI in Japanese, English, Korean, Spanish, French and Hindi (headings printed on the paper stay in Japanese, as these are Japanese formats)
+- UI in Japanese, English, Korean, Simplified Chinese, Traditional Chinese and Spanish (headings printed on the paper stay in Japanese, as these are Japanese formats)
 - Light/dark theme, mobile friendly
